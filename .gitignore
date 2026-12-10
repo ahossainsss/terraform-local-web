@@ -1,0 +1,19 @@
+# Downloaded providers
+.terraform/
+
+# State can contain sensitive information
+*.tfstate
+*.tfstate.*
+
+# Local variable values and saved plans
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+# Local overrides and crash logs
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
