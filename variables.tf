@@ -7,7 +7,7 @@ variable "container_name" {
 variable "host_port" {
   description = "Local port used to access the web server."
   type        = number
-  default     = 8080
+  default     = 8081
 
   validation {
     condition = (
